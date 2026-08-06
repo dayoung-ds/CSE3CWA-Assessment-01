@@ -86,7 +86,7 @@ CSE3CWA-Assessment-01/
 │   └── vite.config.js
 ├── .gitignore
 └── README.md
-```text
+```
 
 ## Installation
 
